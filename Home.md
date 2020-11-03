@@ -1,7 +1,7 @@
 # Inferența pentru pacienții suspecți de COVID
 
 Acest proiect se bazeaza pe determinarea sansei de infectare cu COVID a unui pacient, utilizand informatii medicale si demografice.
-In scopul implementarii proiectului se va utiliza un set de date codificat 
+In scopul implementarii proiectului se va utiliza un set de date codificat pe baza caruia se va dezvolta un model de invatare automata.
 
 Link cerinta: https://ocw.cs.pub.ro/courses/mps/proiect/proiect-1
 
