@@ -11,3 +11,6 @@ Link cerinta: https://ocw.cs.pub.ro/courses/mps/proiect/proiect-1
 * Paraschiv Nicoleta-Manuela -> Dezvoltator
 * Stan Mihaela-Andreea -> Tester / Technical Writer 
 
+Resurse:
+https://ludwig-ai.github.io/ludwig-docs/
+
